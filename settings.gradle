@@ -1,7 +1,7 @@
 pluginManagement {
 	repositories {
 		gradlePluginPortal()
-		maven { url 'https://repo.spring.io/plugins-release' }
+		maven { url 'https://releases.jfrog.io/artifactory/oss-releases' }
 	}
 }
 apply from: "$rootDir/gradle/build-cache-settings.gradle"
